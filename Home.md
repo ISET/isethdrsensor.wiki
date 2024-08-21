@@ -8,3 +8,13 @@ Welcome to the isethdrsensor wiki!
 
 **Scene light groups**. The dataset consists of 2000 scenes, each defined by four spectral radiance maps representing illumination by the sky, headlights, streetlights, and other light sources (e.g., tail lights, bicycle lights). To simulate various lighting conditions, the four maps are combined with different weights. For example, a daytime scene (left) has a bright sky and headlights, while a nighttime scene (right) has a darker sky with prominent headlights and streetlights. Using a lens model incorporating aperture and scratch effects (but excluding inter-reflections), scene radiance is converted to sensor irradiance. The graph on the right illustrates the illumination profile across a horizontal line. Note that headlight intensity remains constant between day and night, while reduced skylight lowers image contrast in darker areas. The software includes tools to select the weights to achieve desired dynamic range and low-light conditions.(lightGroupDynamicRangeSet.m).
 
+![image](https://github.com/user-attachments/assets/12e86577-8516-4f47-aa56-d7391fbf5455)
+
+Figure 8 source code
+
+**Comparing sensors with RGB and RGBW color filter arrays**. Left: The two rows simulate images illuminated
+at different mean levels (0.1 lux, 0.25 lux). The two columns show simulations of RGB (left) and RGBW (right) sensor
+images reconstructed using trained restormer networks for demosaicing and denoising. The image quality of the RGBW
+reconstructions, particularly at darker illuminance levels, are better compared to RGB reconstructions. Right: The graphs
+compare the reconstructed log luminance of the RGB, RGBW, and the ground truth (Ideal) measured along the dashed, white
+line. The RGBW reconstructions are superior in darker image regions.
