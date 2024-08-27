@@ -47,9 +47,11 @@ contrast in parts of the image that are saturated by flare, and thus the combine
 **A split pixel 3-capture sensor in a tunnel.** We modeled a CMOS image sensor (CIS) with a split pixel, 3-capture, design [32]. Each
 pixel contains a large and small photodetector. The sensor acquires two images from the large photodetector, one is read with low gain (LPLG) and a second with high gain (LPHG). The third image is acquired using a small photodetector with low gain (SPLG). Simulated images of these three captures are shown across the top of the figure. The image at the bottom left (Combined) is reconstructed from the three captures. The graph at the lower right shows the log relative voltage from the LPLG sensor (red) and the combined sensor (blue) across a horizontal image line. The saturation of the LPLG data in the tunnel opening is evident; the combined sensor data preserve image contrast across the entire scene. The two curves are displaced vertically from one another for clarity.
 
-## Figure 8
+## Figures 8 and 9
 
 ![image](https://github.com/user-attachments/assets/12e86577-8516-4f47-aa56-d7391fbf5455)
+
+[Figure 8/9 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig08_09/s_hsFigRGBW_Evaluation.html)
 
 **Comparing sensors with RGB and RGBW color filter arrays**. Left: The two rows simulate images illuminated
 at different mean levels (0.1 lux, 0.25 lux). The two columns show simulations of RGB (left) and RGBW (right) sensor
@@ -58,4 +60,3 @@ reconstructions, particularly at darker illuminance levels, are better compared 
 compare the reconstructed log luminance of the RGB, RGBW, and the ground truth (Ideal) measured along the dashed, white
 line. The RGBW reconstructions are superior in darker image regions.
 
-Figure 8 source code
