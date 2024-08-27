@@ -11,7 +11,10 @@ Welcome to the isethdrsensor wiki!
 
 ![image](https://github.com/user-attachments/assets/ab8d80e9-a54f-4cd6-9346-37e94de950fe)
 
-Figure 4 source code
+[Figure 4 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigSensorFlare.html)
+
+[Figure 5/7 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigExposure.html)
+
 
 ![image](https://github.com/user-attachments/assets/dcab25d8-b7c2-44b2-98b1-57a11a83b84a)
 
