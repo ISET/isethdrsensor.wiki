@@ -14,13 +14,17 @@ Welcome to the isethdrsensor wiki!
 
 ![image](https://github.com/user-attachments/assets/ab8d80e9-a54f-4cd6-9346-37e94de950fe)
 
+[Figure 4 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigSensorFlare.html)
+
 **Flare model. **The figure depicts a series of simulated scenes featuring an array of bright lights, resembling headlights, with a dark
 image in the background. The bright light intensities each step down by a factor of 10 across the image. Each scene was rendered using distinct flare parameters. The number of aperture blades increases from four (leftmost column) to a circular aperture (rightmost column). The density of simulated dust and scratches varies from high (top row) to minimal (bottom row).
 
-[Figure 4 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigSensorFlare.html)
 
 
 ## Figures 5 and 7
+
+![image](https://github.com/user-attachments/assets/6e0edacf-42af-4bc2-9a36-869f796cf60b)
+
 [Figure 5/7 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigExposure.html)
 
 **Simulated and measured nighttime driving scenes.** Left: Images in this column were captured in rapid succession by a Google
