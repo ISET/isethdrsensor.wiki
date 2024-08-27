@@ -16,7 +16,7 @@ Welcome to the isethdrsensor wiki!
 
 [Figure 4 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigSensorflare.html)
 
-**Flare model. **The figure depicts a series of simulated scenes featuring an array of bright lights, resembling headlights, with a dark
+**Flare model.** The figure depicts a series of simulated scenes featuring an array of bright lights, resembling headlights, with a dark
 image in the background. The bright light intensities each step down by a factor of 10 across the image. Each scene was rendered using distinct flare parameters. The number of aperture blades increases from four (leftmost column) to a circular aperture (rightmost column). The density of simulated dust and scratches varies from high (top row) to minimal (bottom row).
 
 
@@ -42,10 +42,10 @@ contrast in parts of the image that are saturated by flare, and thus the combine
 
 ![image](https://github.com/user-attachments/assets/dcab25d8-b7c2-44b2-98b1-57a11a83b84a)
 
+[Figure 6 source](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig06/s_hsFigSensorTunnelDay.html)
+
 **A split pixel 3-capture sensor in a tunnel.** We modeled a CMOS image sensor (CIS) with a split pixel, 3-capture, design [32]. Each
 pixel contains a large and small photodetector. The sensor acquires two images from the large photodetector, one is read with low gain (LPLG) and a second with high gain (LPHG). The third image is acquired using a small photodetector with low gain (SPLG). Simulated images of these three captures are shown across the top of the figure. The image at the bottom left (Combined) is reconstructed from the three captures. The graph at the lower right shows the log relative voltage from the LPLG sensor (red) and the combined sensor (blue) across a horizontal image line. The saturation of the LPLG data in the tunnel opening is evident; the combined sensor data preserve image contrast across the entire scene. The two curves are displaced vertically from one another for clarity.
-
-Figure 6 source
 
 ## Figure 8
 
