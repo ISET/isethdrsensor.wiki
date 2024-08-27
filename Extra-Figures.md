@@ -1,7 +1,11 @@
 
-MTF
+# Day to Night Sequence
 
-HDR Gif
+[Sweep out skymap brightness]()
 
-More
+
+# MTF and LSF of the demosaicing network
+
+[MTF/LSF as a function of illuminance]()
+
 
