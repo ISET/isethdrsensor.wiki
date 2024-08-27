@@ -1,7 +1,7 @@
 
 # Day to Night Sequence
 
-[Skymap brightness](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/scripts/fugDynamicRangeGIF/s_hsSkyBrightness.html)
+[Skymap brightness](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/scripts/figDynamicRangeGIF/s_hsSkyBrightness.html)
 
 # MTF and LSF of the demosaicing network
 
