@@ -25,7 +25,7 @@ image in the background. The bright light intensities each step down by a factor
 
 ![image](https://github.com/user-attachments/assets/6e0edacf-42af-4bc2-9a36-869f796cf60b)
 
-[Figure 5/7 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigExposure.html)
+[Figure 5/7 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig05_07/s_hsFigExposure.html)
 
 **Simulated and measured nighttime driving scenes.** Left: Images in this column were captured in rapid succession by a Google
 Pixel 4a, with exposure duration increasing from top to bottom (see inset). Right: Images in this column were simulated, using a model
