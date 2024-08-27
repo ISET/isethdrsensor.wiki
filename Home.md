@@ -14,11 +14,25 @@ Welcome to the isethdrsensor wiki!
 
 ![image](https://github.com/user-attachments/assets/ab8d80e9-a54f-4cd6-9346-37e94de950fe)
 
+Fig. 4. Flare model. The figure depicts a series of simulated scenes featuring an array of bright lights, resembling headlights, with a dark
+image in the background. The bright light intensities each step down by a factor of 10 across the image. Each scene was rendered using distinct flare parameters. The number of aperture blades increases from four (leftmost column) to a circular aperture (rightmost column). The density of simulated dust and scratches varies from high (top row) to minimal (bottom row).
+
 [Figure 4 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigSensorFlare.html)
 
 
 ## Figures 5 and 7
 [Figure 5/7 source code](https://htmlpreview.github.io/?https://github.com/ISET/isethdrsensor/blob/master/figures/fig04/s_hsFigExposure.html)
+
+Fig. 5. Simulated and measured nighttime driving scenes. Left: Images in this column were captured in rapid succession by a Google
+Pixel 4a, with exposure duration increasing from top to bottom (see inset). Right: Images in this column were simulated, using a model
+of the Google Pixel 4a [31]. The spatial extent of the flare, and the corresponding extent of the sensor saturation, are very similar when
+comparing the two columns. The red boxes outline two vulnerable road users: a cyclist (left) and motorcyclist (right). As exposure duration
+increases from 5 to 40 ms both cyclists become more visible. At the longest duration, the flare - arising from headlights behind the cyclists - expands and masks a significant part of these vulnerable road users.
+
+
+Fig. 7. A split pixel 3-capture sensor and flare. We used the scene in Figure 5 and to simulate the 3-capture split pixel image. The
+data from the large photodetector are saturated over large regions, due to lens flare (top). The small photodetector data preserve image
+contrast in parts of the image that are saturated by flare, and thus the combined image enhances the visibility of the motor cyclist (blue boxes). It combined image retains the visibility of the deer in the dark image region (red boxes).
 
 ## Figure 6
 
