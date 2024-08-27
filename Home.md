@@ -18,8 +18,7 @@ Welcome to the isethdrsensor wiki!
 image in the background. The bright light intensities each step down by a factor of 10 across the image. Each scene was rendered using distinct flare parameters. The number of aperture blades increases from four (leftmost column) to a circular aperture (rightmost column). The density of simulated dust and scratches varies from high (top row) to minimal (bottom row).
 
 
-
-## Figures 5 and 7
+# Figures 5 and 7
 
 ![image](https://github.com/user-attachments/assets/6e0edacf-42af-4bc2-9a36-869f796cf60b)
 
@@ -36,7 +35,7 @@ increases from 5 to 40 ms both cyclists become more visible. At the longest dura
 data from the large photodetector are saturated over large regions, due to lens flare (top). The small photodetector data preserve image
 contrast in parts of the image that are saturated by flare, and thus the combined image enhances the visibility of the motor cyclist (blue boxes). It combined image retains the visibility of the deer in the dark image region (red boxes).
 
-## Figure 6
+# Figure 6
 
 ![image](https://github.com/user-attachments/assets/dcab25d8-b7c2-44b2-98b1-57a11a83b84a)
 
@@ -45,7 +44,7 @@ contrast in parts of the image that are saturated by flare, and thus the combine
 **A split pixel 3-capture sensor in a tunnel.** We modeled a CMOS image sensor (CIS) with a split pixel, 3-capture, design [32]. Each
 pixel contains a large and small photodetector. The sensor acquires two images from the large photodetector, one is read with low gain (LPLG) and a second with high gain (LPHG). The third image is acquired using a small photodetector with low gain (SPLG). Simulated images of these three captures are shown across the top of the figure. The image at the bottom left (Combined) is reconstructed from the three captures. The graph at the lower right shows the log relative voltage from the LPLG sensor (red) and the combined sensor (blue) across a horizontal image line. The saturation of the LPLG data in the tunnel opening is evident; the combined sensor data preserve image contrast across the entire scene. The two curves are displaced vertically from one another for clarity.
 
-## Figures 8 and 9
+# Figures 8 and 9
 
 ![image](https://github.com/user-attachments/assets/12e86577-8516-4f47-aa56-d7391fbf5455)
 
