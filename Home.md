@@ -1,6 +1,6 @@
 Welcome to the isethdrsensor wiki!
 
-# Figures
+# Paper Figures
 
 ![image](https://github.com/user-attachments/assets/bb60a6d4-834c-4a75-9229-e0536a66ca4e)
 
